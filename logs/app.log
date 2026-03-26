@@ -1,0 +1,18 @@
+2026-03-23 18:36:19.466 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2026-03-23 18:36:19.575 [main] INFO  com.lj.phoneNumber.PhoneNumberApplication - Starting PhoneNumberApplication using Java 21.0.10 on WIN-20260314MKG with PID 13100 (D:\eclipse-workspace\phoneNumber\target\classes started by Administrator in D:\eclipse-workspace\phoneNumber)
+2026-03-23 18:36:19.576 [main] INFO  com.lj.phoneNumber.PhoneNumberApplication - The following 1 profile is active: "prod"
+2026-03-23 18:36:23.817 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 9099 (http)
+2026-03-23 18:36:23.850 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9099"]
+2026-03-23 18:36:23.855 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-23 18:36:23.856 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-03-23 18:36:24.456 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/phone] - Initializing Spring embedded WebApplicationContext
+2026-03-23 18:36:24.457 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4623 ms
+2026-03-23 18:36:25.256 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2026-03-23 18:36:27.111 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-03-23 18:36:28.924 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9099"]
+2026-03-23 18:36:28.967 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 9099 (http) with context path '/phone'
+2026-03-23 18:36:28.983 [main] INFO  com.lj.phoneNumber.PhoneNumberApplication - Started PhoneNumberApplication in 11.039 seconds (JVM running for 12.954)
+2026-03-23 18:40:41.004 [http-nio-9099-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/phone] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-23 18:40:41.005 [http-nio-9099-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-23 18:40:41.008 [http-nio-9099-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-03-23 18:40:41.095 [http-nio-9099-exec-2] WARN  org.apache.catalina.connector.Request - Creating the temporary upload location [C:\Users\Administrator\AppData\Local\Temp\tomcat.9099.761594190671695124\work\Tomcat\localhost\phone\data\upload_tmp] as it is required by the servlet [dispatcherServlet]
